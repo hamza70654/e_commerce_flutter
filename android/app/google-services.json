@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033199856107",
+    "project_id": "elbarakamarket-90d23",
+    "storage_bucket": "elbarakamarket-90d23.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033199856107:android:2e7e3c0173c204273791ae",
+        "android_client_info": {
+          "package_name": "com.elbarakamarket.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHLZiM5arF39klCJhum6gNIAVae4l9oJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
